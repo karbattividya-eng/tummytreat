@@ -1,0 +1,152 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us -FurFamily Finder</title>
+   <style>
+   body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f8f9fa;
+    color: #333;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #d97904;
+    padding: 10px 20px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+}
+
+.logo img {
+    width: 50px;
+    margin-right: 10px;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+}
+
+nav ul li {
+    margin: 0 15px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+}
+
+nav ul li a.active {
+    color: blue;
+    border-bottom: 2px solid blue;
+}
+
+.contact {
+    text-align: center;
+    margin: 40px 0;
+}
+
+.contact a {
+    color: blue;
+    text-decoration: none;
+}
+
+.map-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    gap: 30px;
+}
+
+.map {
+    width: 60%;
+}
+
+.visit-info {
+    background: #fff;
+    padding: 20px;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+}
+
+.message-button {
+    background-color: blue;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+   </style>
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <img src="images/pup4.jpg" alt="Animal Adoption Logo">
+            <h1>FurFamily Finder</h1>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="home.html">Home</a></li>
+                <li><a href="animal.html">Animal</a></li>
+                <li><a href="aboutus.html">About Us</a></li>
+                <li><a href="contactus.html">Contact Us</a></li>
+                <li><a href="login.html">Login</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="contact">
+        <h2>Contact Us</h2>
+        <p>Email: <a href="mailto:bhaktiavatade8@gmail.com">bhaktiavatade8@gmail.com.ac.th</a></p>
+        <p>Tel: 1-800-676-2775; 1-800-767-7223</p>
+        <p>Facebook: <a href="https://www.facebook.com/furfamilyfinder">www.facebook.com/furfamily finder</a></p>
+    </section>
+
+    <section class="map-container">
+        <div class="map">
+            <iframe
+                width="100%"
+                height="300"
+                style="border:0;"
+                loading="lazy"
+                allowfullscreen
+                src="https://www.google.com/maps?q=Bang-Na+Bangkok&output=embed">
+            </iframe>
+        </div>
+        <div class="visit-info">
+            <h3>Visit us</h3>
+            <p><strong>FurFamily Finder</strong></p>
+            <p>15/22 Bang-Na, Bangkok, 10200</p>
+            <p>Phone: 408-996-1010</p>
+        </div>
+    </section>
+
+   <footer>
+    <a href="message.html">
+        <button class="message-button">Leave us a message!</button>
+    </a>
+</footer>
+</body>
+</html>

@@ -1,0 +1,280 @@
+/* TummyTreat Admin Panel Violet Theme
+   Created for consistent admin interface styling
+*/
+
+:root {
+    --primary-violet: #8e44ad;
+    --primary-violet-dark: #7d3c98;
+    --primary-violet-light: #a569bd;
+    --primary-violet-lighter: #d2b4de;
+    --accent-color: #ff6b6b;
+}
+
+/* Layout Components */
+.sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 100vh;
+    width: 280px;
+    background-color: var(--primary-violet);
+    padding-top: 20px;
+    color: white;
+    z-index: 1000;
+}
+
+.main-content {
+    margin-left: 280px;
+    padding: 30px;
+    background-color: #f8f9fa;
+    min-height: 100vh;
+}
+
+/* Navigation */
+.sidebar-link {
+    color: #fff;
+    text-decoration: none;
+    padding: 12px 25px;
+    display: block;
+    transition: all 0.3s;
+    margin-bottom: 5px;
+    font-size: 16px;
+    border-radius: 5px;
+    margin-left: 10px;
+    margin-right: 10px;
+}
+
+.sidebar-link:hover, .sidebar-link.active {
+    background-color: var(--primary-violet-dark);
+    color: #fff;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+.sidebar-link.active {
+    background-color: var(--primary-violet-dark);
+    border-left: 4px solid #fff;
+}
+
+/* Cards and Containers */
+.card {
+    border: none;
+    border-radius: 12px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+    margin-bottom: 30px;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.stat-card {
+    background: linear-gradient(45deg, var(--primary-violet), var(--primary-violet-light));
+    color: white;
+    padding: 10px;
+}
+
+.orders-card {
+    background: linear-gradient(45deg, var(--primary-violet-light), var(--primary-violet-lighter));
+    color: white;
+}
+
+.users-card {
+    background: linear-gradient(45deg, var(--primary-violet), var(--primary-violet-dark));
+    color: white;
+}
+
+.revenue-card {
+    background: linear-gradient(45deg, var(--primary-violet-light), var(--primary-violet-lighter));
+    color: white;
+}
+
+.messages-card {
+    background: linear-gradient(45deg, var(--primary-violet), var(--primary-violet-light));
+    color: white;
+}
+
+.category-card {
+    background: linear-gradient(45deg, var(--primary-violet-light), var(--primary-violet-lighter));
+    color: white;
+}
+
+.table-container {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.1);
+    margin-bottom: 30px;
+}
+
+.admin-header {
+    background: white;
+    padding: 20px 25px;
+    margin-bottom: 30px;
+    border-radius: 12px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.1);
+}
+
+/* Tables and Forms */
+.table > :not(caption) > * > * {
+    padding: 15px;
+}
+
+.table th {
+    font-weight: 600;
+    color: #495057;
+}
+
+.btn {
+    padding: 8px 16px;
+    border-radius: 8px;
+}
+
+.card-body {
+    padding: 25px;
+}
+
+.form-control {
+    padding: 12px;
+    border-radius: 8px;
+}
+
+.form-label {
+    font-weight: 500;
+    margin-bottom: 8px;
+}
+
+/* Headings and Typography */
+.section-heading {
+    margin-bottom: 20px;
+    color: #343a40;
+    font-weight: 600;
+}
+
+.stat-card .card-body h2 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin: 10px 0;
+}
+
+.stat-card .card-body h5 {
+    font-size: 1.2rem;
+    font-weight: 500;
+}
+
+/* Button Styles */
+.btn-primary {
+    background-color: var(--primary-violet);
+    border-color: var(--primary-violet);
+}
+
+.btn-primary:hover {
+    background-color: var(--primary-violet-dark);
+    border-color: var(--primary-violet-dark);
+}
+
+.btn-outline-primary {
+    border-color: var(--primary-violet);
+    color: var(--primary-violet);
+}
+
+.btn-outline-primary:hover {
+    background-color: var(--primary-violet);
+    border-color: var(--primary-violet);
+    color: white;
+}
+
+/* Bootstrap Overrides */
+.bg-primary {
+    background-color: var(--primary-violet) !important;
+}
+
+.text-primary {
+    color: var(--primary-violet) !important;
+}
+
+.list-group-item.active {
+    background-color: var(--primary-violet);
+    border-color: var(--primary-violet);
+}
+
+.page-item.active .page-link {
+    background-color: var(--primary-violet);
+    border-color: var(--primary-violet);
+}
+
+.page-link {
+    color: var(--primary-violet);
+}
+
+/* Special Elements */
+.stat-card .btn-light {
+    background-color: rgba(255, 255, 255, 0.2);
+    border: none;
+    color: white;
+    margin-top: 10px;
+    transition: all 0.3s;
+}
+
+.stat-card .btn-light:hover {
+    background-color: rgba(255, 255, 255, 0.3);
+}
+
+/* Modal Styling */
+.modal-content {
+    border-radius: 12px;
+    border: none;
+    box-shadow: 0 0 25px rgba(0,0,0,0.15);
+}
+
+.modal-header {
+    border-bottom: 1px solid #eee;
+    padding: 20px 25px;
+}
+
+.modal-body {
+    padding: 25px;
+}
+
+.modal-footer {
+    border-top: 1px solid #eee;
+    padding: 20px 25px;
+}
+
+/* Badge Styling */
+.badge-pending {
+    background-color: #ffc107;
+    color: #000;
+}
+
+.badge-completed {
+    background-color: #28a745;
+}
+
+.badge-cancelled {
+    background-color: #dc3545;
+}
+
+/* Status Indicators */
+.message-unread {
+    font-weight: bold;
+}
+
+.message-preview {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    max-width: 200px;
+    display: inline-block;
+}
+
+/* Pagination */
+.pagination {
+    margin-top: 30px;
+}
+
+.page-link {
+    padding: 10px 15px;
+    margin: 0 5px;
+    border-radius: 6px;
+} 

@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>TummyTreat Database Fix Instructions</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f5f5f5;
+        }
+        h1, h2, h3 {
+            color: #6200ea;
+        }
+        .step {
+            background: white;
+            border-radius: 8px;
+            padding: 15px;
+            margin-bottom: 20px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        code {
+            background: #f8f9fa;
+            padding: 2px 5px;
+            border-radius: 3px;
+            font-family: Consolas, Monaco, 'Andale Mono', monospace;
+        }
+        pre {
+            background: #f8f9fa;
+            padding: 10px;
+            border-radius: 4px;
+            overflow: auto;
+        }
+        .important {
+            border-left: 4px solid #ff4081;
+            padding-left: 15px;
+            background-color: #fff8f8;
+            margin: 15px 0;
+            padding: 10px;
+        }
+        .btn {
+            display: inline-block;
+            background: #6200ea;
+            color: white;
+            padding: 10px 15px;
+            border-radius: 4px;
+            text-decoration: none;
+            margin-top: 10px;
+        }
+        .btn:hover {
+            background: #7c4dff;
+        }
+    </style>
+</head>
+<body>
+    <h1>TummyTreat Database Fix Instructions</h1>
+    
+    <div class="important">
+        <h3>🚨 Problem Summary</h3>
+        <p>Your database tables aren't storing data because there might be issues with:</p>
+        <ol>
+            <li>Table creation (tables may not exist)</li>
+            <li>Database connection (wrong database name)</li>
+            <li>Form data submission</li>
+            <li>SQL queries in your application code</li>
+        </ol>
+    </div>
+    
+    <div class="step">
+        <h2>Step 1: Fix Database Connection</h2>
+        <p>Your issue is likely related to an incorrect database name in your application.</p>
+        <p>We fixed the <code>lib/functions.php</code> file to connect to <code>"tummytreat2"</code> instead of <code>"Food_Delivery"</code>.</p>
+        <p><strong>If any other files in your application have database connections, check those as well to ensure they're using "tummytreat2".</strong></p>
+    </div>
+    
+    <div class="step">
+        <h2>Step 2: Set Up Database Tables</h2>
+        <p>Run the master setup script to ensure all necessary tables exist and have the correct structure:</p>
+        <p><a href="http://localhost/tummytreat/master_setup.php" class="btn" target="_blank">Run Master Setup</a></p>
+        <p>This script will:</p>
+        <ul>
+            <li>Check database connection</li>
+            <li>Create the database if it doesn't exist</li>
+            <li>Set up all required tables</li>
+        </ul>
+    </div>
+    
+    <div class="step">
+        <h2>Step 3: Test Database Operations</h2>
+        <p>Use the database operations debug tool to test each table directly:</p>
+        <p><a href="http://localhost/tummytreat/debug_db_operations.php" class="btn" target="_blank">Test Database Operations</a></p>
+        <p>This tool will:</p>
+        <ul>
+            <li>Test your database connection</li>
+            <li>Verify all tables exist</li>
+            <li>Test insert permissions on each table</li>
+            <li>Allow you to manually test table insertions</li>
+        </ul>
+    </div>
+    
+    <div class="step">
+        <h2>Step 4: Debug Your Forms</h2>
+        <p>Temporarily modify your forms to use the form debugging tool:</p>
+        <pre>&lt;form method="post" action="debug_application_form.php"&gt;</pre>
+        <p>Or add the form tracer to your existing form processing scripts:</p>
+        <pre>&lt;?php
+// Add this at the top of your form processing script (e.g., process_order.php)
+include('form_tracer.php');
+
+// Replace your database connection code with:
+$conn = get_traced_db_connection("localhost", "root", "", "tummytreat2");
+?&gt;</pre>
+        <p>This will log all form submissions and database operations to help diagnose issues.</p>
+    </div>
+    
+    <div class="step">
+        <h2>Step 5: Check Your Application Files</h2>
+        <p>Verify these crucial files:</p>
+        <ol>
+            <li>
+                <strong>Database Connection:</strong> Make sure all PHP files that access the database are connecting to "tummytreat2"
+            </li>
+            <li>
+                <strong>Form Processing:</strong> Check that form actions point to the correct processing scripts and field names match what your processing scripts expect
+            </li>
+            <li>
+                <strong>Error Handling:</strong> Add proper error reporting in your scripts to catch and display errors
+            </li>
+        </ol>
+    </div>
+    
+    <div class="important">
+        <h3>⚠️ XAMPP Configuration</h3>
+        <p>Ensure your XAMPP services are running correctly:</p>
+        <ol>
+            <li>Open XAMPP Control Panel</li>
+            <li>Check that Apache and MySQL are both running (green)</li>
+            <li>If MySQL won't start, it might be due to port conflicts or damaged data files</li>
+        </ol>
+    </div>
+    
+    <div class="step">
+        <h2>Debugging Tools We've Created</h2>
+        <ul>
+            <li><a href="master_setup.php">master_setup.php</a> - Sets up all required database tables</li>
+            <li><a href="debug_db_operations.php">debug_db_operations.php</a> - Tests database operations directly</li>
+            <li><a href="debug_application_form.php">debug_application_form.php</a> - Debugs form submissions</li>
+            <li><a href="form_tracer.php">form_tracer.php</a> - Include file for tracing form processing</li>
+        </ul>
+    </div>
+    
+    <div class="step">
+        <h2>Next Steps After Fixing</h2>
+        <p>Once your database issues are resolved:</p>
+        <ol>
+            <li>Revert any temporary changes to your form actions</li>
+            <li>Remove any debugging code</li>
+            <li>Test the full application flow</li>
+            <li>Consider adding a permanent logging system for errors</li>
+        </ol>
+    </div>
+</body>
+</html> 

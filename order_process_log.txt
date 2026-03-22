@@ -1,0 +1,120 @@
+[2025-04-04 18:56:00] Process started
+[2025-04-04 18:56:00] Database connection successful
+[2025-04-04 18:56:00] POST data received: Array
+(
+    [firstName] => moneshmergu
+    [lastName] => mergu
+    [address] => abc
+    [city] => Solapur
+    [state] => india
+    [postcode] => 40031
+    [phone] => 9699545020
+    [email] => moneshmergu@gmail.com
+    [notes] => none
+    [paymentMethod] => COD
+    [totalAmount] => 438.5
+    [items] => [{"id":1,"name":"Sandwich","price":70,"image":"assets/images/breakfast1.png","quantity":1},{"id":24,"name":"Chow Mein","price":100,"image":"assets/images/lunch10.png","quantity":2},{"id":23,"name":"Beef Sliders","price":100,"image":"http://localhost/tummytreat/assets/images/lunch0.png","quantity":1}]
+)
+
+[2025-04-04 18:56:00] Processed data: User ID: 89, Name: moneshmergu mergu, Payment: COD, Amount: 438.5
+[2025-04-04 18:56:00] Orders table columns: id, user_id, first_name, last_name, email, phone, address, city, state, postcode, notes, payment_method, payment_id, payment_status, total_amount, order_status, created_at
+[2025-04-04 18:56:00] SQL query: INSERT INTO orders (user_id, first_name, last_name, email, phone, address, city, state, postcode, notes, payment_method, payment_id, payment_status, total_amount) 
+            VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+[2025-04-04 18:56:00] Order inserted successfully with ID: 1
+[2025-04-04 18:56:00] Processing 3 order items
+[2025-04-04 18:56:00] Inserted item: Sandwich, Price: 70, Qty: 1 - Success
+[2025-04-04 18:56:00] Inserted item: Chow Mein, Price: 100, Qty: 2 - Success
+[2025-04-04 18:56:00] Inserted item: Beef Sliders, Price: 100, Qty: 1 - Success
+[2025-04-04 18:56:00] Order process completed successfully
+[2025-04-04 18:56:00] Process completed
+[2025-04-04 20:16:59] Process started
+[2025-04-04 20:16:59] Database connection successful
+[2025-04-04 20:16:59] POST data received: Array
+(
+    [firstName] => moneshmergu
+    [lastName] => mergu
+    [address] => abc
+    [city] => Solapur
+    [state] => india
+    [postcode] => 40031
+    [phone] => 9699545020
+    [email] => moneshmergu@gmail.com
+    [notes] => nnno
+    [paymentMethod] => COD
+    [totalAmount] => 100
+    [items] => [{"id":30,"name":"Lasagne","price":50,"image":"http://localhost/tummytreat/assets/images/lunch8.png","quantity":1}]
+)
+
+[2025-04-04 20:16:59] Processed data: User ID: , Name: moneshmergu mergu, Payment: COD, Amount: 100
+[2025-04-04 20:16:59] Orders table columns: id, user_id, first_name, last_name, email, phone, address, city, state, postcode, notes, payment_method, payment_id, payment_status, total_amount, order_status, created_at, full_name, payment_amount
+[2025-04-04 20:16:59] SQL query: INSERT INTO orders (user_id, first_name, last_name, email, phone, address, city, state, postcode, notes, payment_method, payment_id, payment_status, total_amount) 
+            VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+[2025-04-04 20:16:59] Order inserted successfully with ID: 2
+[2025-04-04 20:16:59] Processing 1 order items
+[2025-04-04 20:16:59] Inserted item: Lasagne, Price: 50, Qty: 1 - Success
+[2025-04-04 20:16:59] Order process completed successfully
+[2025-04-04 20:16:59] Process completed
+[2025-04-05 06:28:01] Process started
+[2025-04-05 06:28:01] Database connection successful
+[2025-04-05 06:28:01] POST data received: Array
+(
+    [firstName] => vaishnavi
+    [lastName] => karbatti
+    [address] => 279,asha nagar
+    [city] => Solapur
+    [state] => solapur
+    [postcode] => 413006
+    [phone] => 9307850301
+    [email] => vaishnavikarbatti7@gmail.com
+    [notes] => Good....
+    [paymentMethod] => COD
+    [totalAmount] => 890
+    [items] => [{"id":1,"name":"Sandwich","price":70,"image":"http://localhost/tummytreat/assets/images/breakfast1.png","quantity":3},{"id":15,"name":"Chapati Bhaji","price":150,"image":"assets/images/dinner4.png","quantity":1},{"id":14,"name":"Aloo Chapati","price":180,"image":"assets/images/dinner3.png","quantity":1},{"id":13,"name":"Matar Paneer","price":150,"image":"assets/images/dinner2.png","quantity":1},{"id":22,"name":"Light Paneer Curry","price":150,"image":"assets/images/dinner10.JPG","quantity":1}]
+)
+
+[2025-04-05 06:28:01] Processed data: User ID: 90, Name: vaishnavi karbatti, Payment: COD, Amount: 890
+[2025-04-05 06:28:01] Orders table columns: id, user_id, first_name, last_name, email, phone, address, city, state, postcode, notes, payment_method, total_amount, order_status, created_at
+[2025-04-05 06:28:01] Missing required columns in orders table: payment_id, payment_status
+[2025-04-05 06:28:01] Attempting to add missing columns
+[2025-04-05 06:28:01] Adding column payment_id: Success
+[2025-04-05 06:28:01] Adding column payment_status: Success
+[2025-04-05 06:28:01] SQL query: INSERT INTO orders (user_id, first_name, last_name, email, phone, address, city, state, postcode, notes, payment_method, payment_id, payment_status, total_amount) 
+            VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+[2025-04-05 06:28:01] Order inserted successfully with ID: 1
+[2025-04-05 06:28:01] Processing 5 order items
+[2025-04-05 06:28:01] Inserted item: Sandwich, Price: 70, Qty: 3 - Success
+[2025-04-05 06:28:01] Inserted item: Chapati Bhaji, Price: 150, Qty: 1 - Success
+[2025-04-05 06:28:01] Inserted item: Aloo Chapati, Price: 180, Qty: 1 - Success
+[2025-04-05 06:28:01] Inserted item: Matar Paneer, Price: 150, Qty: 1 - Success
+[2025-04-05 06:28:01] Inserted item: Light Paneer Curry, Price: 150, Qty: 1 - Success
+[2025-04-05 06:28:01] Order process completed successfully
+[2025-04-05 06:28:01] Process completed
+[2026-03-22 08:11:41] Process started
+[2026-03-22 08:11:41] Database connection successful
+[2026-03-22 08:11:41] POST data received: Array
+(
+    [firstName] => Vaishnavi
+    [lastName] => Karbatti
+    [address] => 279,Asha nagar midc solapur
+    [city] => solapur
+    [state] => Maharashtra
+    [postcode] => 413006
+    [phone] => 09307850301
+    [email] => vaishnavikarbatti.comp@gmail.com
+    [notes] => bb
+    [paymentMethod] => COD
+    [totalAmount] => 355
+    [items] => [{"id":3,"name":"Vermicelli Upama","price":80,"image":"http://localhost/tummytreat/tummytreat/assets/images/breakfast3.png","quantity":1},{"id":5,"name":"Upama","price":100,"image":"http://localhost/tummytreat/tummytreat/assets/images/breakfast5.png","quantity":1},{"id":28,"name":"Peanut Sadheko","price":125,"image":"http://localhost/tummytreat/assets/images/lunch6.png","quantity":1}]
+)
+
+[2026-03-22 08:11:41] Processed data: User ID: , Name: Vaishnavi Karbatti, Payment: COD, Amount: 355
+[2026-03-22 08:11:41] Orders table columns: id, user_id, first_name, last_name, email, phone, address, city, state, postcode, notes, payment_method, payment_id, payment_status, total_amount, order_status, created_at
+[2026-03-22 08:11:41] SQL query: INSERT INTO orders (user_id, first_name, last_name, email, phone, address, city, state, postcode, notes, payment_method, payment_id, payment_status, total_amount) 
+            VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+[2026-03-22 08:11:41] Order inserted successfully with ID: 11
+[2026-03-22 08:11:41] Processing 3 order items
+[2026-03-22 08:11:41] Inserted item: Vermicelli Upama, Price: 80, Qty: 1 - Success
+[2026-03-22 08:11:41] Inserted item: Upama, Price: 100, Qty: 1 - Success
+[2026-03-22 08:11:41] Inserted item: Peanut Sadheko, Price: 125, Qty: 1 - Success
+[2026-03-22 08:11:41] Order process completed successfully
+[2026-03-22 08:11:41] Process completed

@@ -1,0 +1,856 @@
+.header_container
+{
+    height: 120px;
+    background-color: rgb(203, 43, 144);
+    width: 100%;
+
+}
+body
+{
+ margin: 0px;
+}
+.logo{
+    height: 120px;
+    margin-left: 100px;
+}
+.menu_container{
+    margin-top: 50px;
+    margin-right: 130px;
+    float:right;
+    top:30px;
+    
+}
+.menu
+{
+    font-size: 20px;
+    font-family: Comic Sans MS;
+    text-decoration: none;
+    color: rgb(235, 243, 235);
+    padding-left: 5px;
+    padding:5px;
+    display: inline-table;
+    margin-left: 10px;
+    border-top-left-radius:10px;
+    border-bottom-right-radius: 5px;
+    border: 0.5px solid #21e61a;
+    box-shadow: 5px 5px 5px 3px #2e0e0e57;
+    text-align:center;
+   
+    /*font-weight: bold;*/
+   
+
+}
+.menu:hover
+{
+    background-color: rgb(13, 14, 13);
+    color: rgb(8, 162, 41);
+    text-decoration: underline;
+}
+
+.mid_container
+{
+    border: 1px solid;
+    height: 1100px;
+}
+
+
+.mid_container1
+{
+    border: 1px solid;
+    height: 2000;
+}
+.mid_container2
+{
+    height: 1800px;
+}
+
+
+.Help_wallpaper {
+    width: 100%; /* Use full width */
+    height: auto; /* Maintain aspect ratio */
+    max-height: 700px; /* Set max height to prevent it from being too large */
+}
+
+.web_footer
+{
+    /*text-align: center;*/
+    background-color: rgb(8, 162, 41);
+    font-size: 17px;
+    font-family: Comic Sans MS;
+    padding: 15px;
+}
+.web_footer01
+{
+    background-color: green;
+    font-size: 17px;
+    font-family: Comic Sans MS;
+    padding: 15px;
+}
+.footer_design
+{
+    float: right;
+}
+.footer_menu_container
+{
+    text-align: center;
+    margin-bottom: 1px;
+    padding: 30px;
+    background-image:url(../assets/images/background1.jpg);
+}
+.footer_menu{
+    font-size: 20px;
+    font-family: Comic Sans MS;
+    text-decoration: none;
+    color: rgb(13, 14, 13);
+    padding-left: 1px;
+    display: inline-table;
+    margin-left: 5px;
+    margin-right: 5px;
+    border-top-left-radius:12px;
+    border-bottom-right-radius: 5px;
+}
+
+.page_heading
+{
+    text-align: center;
+    font-size: 18px;
+    color: #108709;
+    font-family: Comic Sans MS;
+
+}
+
+
+.form_container {
+    position: absolute;
+    top: 60%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: rgba(255, 255, 255, 0.8); /* Transparent white background */
+    padding: 50px;
+    border-radius: 20px;
+    width: 450px;
+    text-align: center;
+    background-image:url(../assets/images/background1.jpg) ;
+}
+.form_container5
+{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 90%;
+    padding: 20px;
+    border-radius: 10px;
+    width: 450px;
+    text-align: center;
+    float: left;
+    
+    
+}
+.form_container1
+{
+    border: 1px solid;
+    width: 450px;
+    margin: auto;
+    background-color: #08a229;
+    padding: 7px;
+    border-top-left-radius:20px;
+    border-bottom-right-radius: 20px;
+    border-top-right-radius:20px;
+    border-bottom-left-radius: 20px;
+    background-image:url(../assets/images/background1.jpg) ;
+
+}
+.form_container01
+{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    padding: 20px;
+    border-radius: 10px;
+    width: 700px;
+    text-align: center;
+    background-image:url(../assets/images/wallpaper3.png) ;
+}
+.form_container02
+{
+    font-size: 18px;
+    background-color: green;
+    color: #e5e3e9;
+    padding: 20px;
+    width: 50%;
+    border-radius: 50px;
+    border: 1px solid;
+    font-family: Comic Sans MS;
+    background-image:url(../assets/images/background1.jpg) ;
+
+}
+.form_label{
+    font-family:Comic Sans MS;
+    font-size: 15px;
+
+}
+.form_input_txt
+{
+    padding: 10px;
+    font-family: Comic Sans MS;
+    font-size: 15px;
+    width: 90%;
+    margin-bottom: 10px;
+    border: 1px solid;
+    border-radius:25px;
+}
+
+.index_wall
+{
+    width: 100%;
+    height: 150%;
+
+}
+#msg
+{
+    padding:50px;
+    width: 72%;
+    
+}
+#city
+{
+    width:95%;
+}
+
+.form_button
+{
+    font-size: 18px;
+    background-color: green;
+    color: #e5e3e9;
+    padding:12px;
+    width: 47%;
+    border-radius: 25px;
+    border: 1px solid;
+    font-family: Comic Sans MS;
+
+        
+}
+.form_button:hover
+{
+    font-size: 18px;
+    background-color: #0d0d0d;
+    color: #e5e3e9;
+    padding:12px;
+    width: 47%;
+    border-radius: 25px;
+    border: 1px solid;
+    font-family: Comic Sans MS;
+    background-color:black;
+    color: white;
+}
+.form_button01
+{
+    font-size: 18px;
+    background-color: green;
+    color: #e5e3e9;
+    padding:12px;
+    width: 95%;
+    border-radius: 25px;
+    border: 1px solid;
+    font-family: Comic Sans MS;
+}
+
+.form_button01:hover
+{
+    font-size: 18px;
+    background-color:green;
+    color: #e5e3e9;
+    padding:12px;
+    width: 95%;
+    border-radius: 25px;
+    border: 1px solid;
+    font-family: Comic Sans MS;
+    background-color:black;
+    color: white;
+}
+
+.form_button02
+{
+    font-size: 18px;
+    background-color: green;
+    color: #e5e3e9;
+    padding: 15px;
+    width: 100%;
+    text-align: center;
+    border-radius: 25px;
+    border: 3px solid;
+    font-family: Comic Sans MS;
+    
+
+    
+}
+.form_button02:hover {
+    font-size: 18px;
+    background-color: black;
+    color: white;
+    border: 3px solid;
+    width: 100%;
+    border-radius: 25px;
+    font-family: Comic Sans MS;
+}
+
+.font_styles
+{
+    font-size: 18px;
+    font-family: Comic Sans MS;
+    color: black;
+
+}
+
+.forget_pwd_link
+{
+    display: inline-table;
+    font-family: Comic Sans MS;
+    font-size: 13px;
+    width: 100%;
+    text-align: center;
+    margin-top: 15px;
+    text-decoration: none;
+    color: black;   
+}
+.forget_pwd_link:hover{
+    color: aliceblue;
+    text-decoration: underline;
+    color: rgb(13, 14, 13);
+}
+.Help_button
+{
+    font-size: 18px;
+    background-color: black;
+    color: white;
+    border: 3px solid;
+    border-radius: 25px;
+    font-family: Comic Sans MS;
+    padding: 5px;
+}
+.Help_button1
+{
+    font-size: 18px;
+    color: white;
+    border: 3px solid;
+    border-radius: 25px;
+    font-family: Comic Sans MS;
+    padding: 5px;
+    float: right;
+    background-color: #091301;
+    color: white;
+    border: none;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.Help_button2
+{
+    font-size: 18px;
+    color: white;
+    border: 3px solid;
+    border-radius: 25px;
+    font-family: Comic Sans MS;
+    padding: 5px;
+    float: right;
+    background-color: #091301;
+    color: white;
+    border: none;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.Next_btn
+{
+    font-size: 18px;
+    background-color:green;
+    color: white;
+    border: 0.5px solid;
+    border-radius: 20px;
+    font-family: Comic Sans MS;
+    padding: 15px;
+    text-align: center;
+    float: left;
+    width: 47%;
+
+}
+
+.Next_btn:hover
+{
+    font-size: 18px;
+    background-color: black;
+    color: white;
+    border: 0.5px solid;
+    border-radius: 20px;
+    font-family: Comic Sans MS;
+    padding: 15px;
+    text-align: center;
+    width: 47%;
+    float: left;
+
+
+} /* Header styles */
+.header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    background-color: #28a745;
+    padding: 15px 0;
+    text-align: center;
+    color: white;
+    z-index: 1000;
+}
+
+.header img {
+    height: 60px;
+}
+
+.nav-bar {
+    margin-top: 10px;
+}
+
+.nav-bar a {
+    text-decoration: none;
+    color: white;
+    margin: 0 15px;
+    padding: 8px 15px;
+    border: 2px solid white;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.nav-bar a:hover {
+    background-color: white;
+    color: #27ae60;
+}
+
+@media only screen and (max-width:700px)
+{
+    .menu
+    {
+        padding: 5px;
+        font-size: 5px;
+
+    }
+
+}
+
+
+
+#menu{
+    background-color: red;
+}
+
+
+.blog_wallpaper
+{
+    width: 100%;
+    height: 95%;
+}
+
+.Product
+{
+    font-family: Comic Sans MS;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    outline: none;
+    border: none;
+    text-decoration: none;
+    transition: all .2s linear;
+    text-decoration: capitalize;
+    font-size: 15px;
+    overflow-x: hidden;
+    background: #eeee;
+}
+
+.container{
+    max-width: 1200px;
+    margin:0 auto;
+    padding: 3rem 2rem;
+}
+.title {
+    font-size:30px;
+    color: #444;
+    margin-bottom: 1rem;
+    text-transform: uppercase;
+    text-align: center;
+}
+
+.title:hover{
+    font-size:30px;
+    color: #444;
+    margin-bottom: 1rem;
+    text-transform: uppercase;
+    text-align: center;
+    color: #08a229;
+
+}
+
+ 
+.Products-container{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(20rem,1fr));
+    gap: 2rem;
+}
+
+
+.Product
+{
+    text-align: center;
+    padding: 3rem 2rem;
+    background: #fff;
+    box-shadow: 1rem rgba(0,0,0,.1);
+    outline: .1rem solid #ccc;
+    outline-offset:-1.5rem;
+
+}
+.img
+{
+    height: 150px;
+} 
+
+.img:hover{
+    transform: scale(.9);
+}
+
+.Product h3{
+    padding: 0.1rem;
+    font-size: 1.5rem;
+    color: #444;
+}
+.Product:hover h3
+{
+    font-size: 1.5rem;
+    color: #444;
+}
+.products-preview 
+{
+    position: fixed;
+    top: 0;
+    left: 0;
+    min-height: 100vh;
+    width: 100%;
+    display: flex;
+    background: rgba(0,0,0,.8);
+    align-items: center;
+    justify-content: center;
+}
+.preview {
+    display: none;
+    padding: 2rem;
+    text-align: center;
+    background: #fff;
+    position: relative;
+    margin: 2rem;
+    width: 40rem;
+}
+.active
+{
+    display: inline-block;
+}
+.img{
+    height: 13rem;
+}
+.cart
+{
+    font-size: 18px;
+    background-color:  rgb(21, 138, 39);;
+    color: white;
+    border: 3px solid;
+    border-radius: 25px;
+    font-family: Comic Sans MS;
+    padding: 5px;
+    float: left;
+
+}
+
+.cart:hover
+{
+    font-size: 18px;
+    background-color: rgb(101, 7, 116);
+    color: white;
+    border: 3px solid;
+    border-radius: 25px;
+    font-family: Comic Sans MS;
+    padding: 5px;
+    float: left;
+}
+
+.cart1
+{
+    font-size: 18px;
+    background-color:  rgb(21, 138, 39);;
+    color: white;
+    border: 3px solid;
+    border-radius: 25px;
+    font-family: Comic Sans MS;
+    padding: 5px;
+    float: left;
+
+}
+
+.cart1:hover
+{
+    font-size: 18px;
+    background-color: rgb(101, 7, 116);
+    color: white;
+    border: 3px solid;
+    border-radius: 25px;
+    font-family: Comic Sans MS;
+    padding: 5px;
+    float: left;
+}
+
+.agri
+{
+    height: 40%;
+    width: 100%;
+}
+
+.blog1
+{
+    height: 25%;
+    width: 25%;
+    border-radius: 500px;
+    float: left;
+}
+
+.blog2
+{
+    height: 25%;
+    width: 25%;
+    border-radius: 500px;
+    float: right;
+}
+
+.blog_txt
+{
+    text-align: center;
+    font-family: Comic Sans MS;
+    font-size: 20px;
+}
+
+.feedback
+{
+    text-align: center;
+    padding: 3rem 2rem;
+    background: #fff;
+    box-shadow: 1rem rgba(0,0,0,.1);
+    font-family: Comic Sans MS;
+    outline: .1rem solid #ccc;
+    outline-offset:-1.5rem;
+
+}
+
+.feedback h3{
+    padding: 0.5rem;
+    font-size: 1.5rem;
+    color: #444;
+}
+
+
+
+.Suggestion
+{
+    text-align: center;
+    padding: 3rem 2rem;
+    background: #fff;
+    box-shadow: 1rem rgba(0,0,0,.1);
+    font-family: Comic Sans MS;
+    outline: .1rem solid #ccc;
+    outline-offset:-1.5rem;
+}
+
+
+.Suggestion h3{
+    padding: 0.5rem;
+    font-size: 1.5rem;
+    color: #444;
+}
+
+.Suggestion1
+{
+    text-align: center;
+    padding: 3rem 2rem;
+    background: #fff;
+    box-shadow: 1rem rgba(0,0,0,.1);
+    font-family: Comic Sans MS;
+    outline: .1rem solid #ccc;
+    outline-offset:-1.5rem;
+
+}
+
+ h3:hover{
+    padding: 0.5rem;
+    font-size: 1.5rem;
+    color: #444;
+}
+
+
+.img01
+{
+    height: 300px;
+    width: 350px;
+
+}
+
+.img02
+{
+    height: 300px;
+    width: 350px;
+
+}
+
+
+.blog-container
+{
+    height: 70%;
+    width: 100%;
+}
+
+.image2
+{
+    height: 50px;
+    width: 50px;
+}
+
+.font01 {
+    text-align: center;
+    background-color: #fff;
+    font-family: "Comic Sans MS", cursive, sans-serif;
+    font-size: 12px;
+    padding: 20px; /* Optional: Adds padding for better readability */
+    line-height: 1.5; /* Optional: Increases line spacing */
+    color: #333; /* Optional: Dark text color for readability */
+}
+
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+table td {
+    padding: 8px;
+    border-bottom: 1px solid #ccc;
+}
+
+.add-to-cart {
+    background-color: #4a7729;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.add-to-cart:hover {
+    background-color: #365c1a;
+}
+
+
+.cart-container
+{
+        font-size: 30px;
+        color: #444;
+        margin-bottom: 1rem;
+        text-transform: uppercase;
+        text-align: center;
+}
+
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #f8f8f8;
+}
+
+.payment-container {
+    width: 100%;
+    max-width: 500px;
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    text-align: center;
+}
+
+.payment-container h2 {
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.payment-form {
+    display: flex;
+    flex-direction: column;
+}
+
+.payment-form label {
+    margin-bottom: 5px;
+    color: #333;
+    text-align: left;
+}
+
+.payment-form input {
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+.payment-form button {
+    padding: 10px;
+    font-size: 18px;
+    color: #fff;
+    background-color: #28a745;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.payment-form button:hover {
+    background-color: #218838;
+}
+
+.qr-section {
+    margin-top: 20px;
+    display: none;
+    text-align: center;
+}
+
+.qr-section h3 {
+    margin-bottom: 10px;
+    color: #333;
+}
+
+.qr-section img.qr-code {
+    width: 200px;
+    height: 200px;
+    margin-bottom: 10px;
+}
+
+.qr-section p {
+    color: #555;
+}
+
+
+
+
+
+
